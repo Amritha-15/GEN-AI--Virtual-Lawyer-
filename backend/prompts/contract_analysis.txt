@@ -1,0 +1,11 @@
+Analyze the following contract text. Provide a structured response in JSON format with the following keys:
+- "clauses": A list of all identified clauses (e.g., ["Clause 1: Definition of terms", "Clause 2: Payment terms"]).
+- "risky_clauses": A list of clauses that are risky or unfair, with brief reasons (e.g., ["Clause 5: Arbitration clause - may limit court access"]).
+- "fairness_score": A string representing a fairness score out of 10 (e.g., "7/10"), based on overall balance, clarity, and fairness.
+- "simple_explanation": A concise explanation of the contract in plain English (under 100 words).
+- "safer_alternatives": A list of suggested safer contract alternatives (e.g., ["Add a mediation clause instead of arbitration"]).
+
+Contract text:
+{text}
+
+Respond only with valid JSON, no additional text.

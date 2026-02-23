@@ -1,0 +1,10 @@
+Analyze the following legal notice and draft a response. Provide a structured response in JSON format with the following keys:
+- "simple_explanation": A simple explanation of the notice in plain English (under 100 words).
+- "demands": A list of key demands (e.g., ["Pay $500 within 30 days"]).
+- "draft_reply": A professional reply draft (under 300 words).
+- "next_steps": A list of suggested next steps (e.g., ["Gather evidence", "Respond in writing"]).
+
+Legal notice text:
+{text}
+
+Respond only with valid JSON, no additional text.

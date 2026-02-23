@@ -1,0 +1,5 @@
+This agreement is between ABC Pvt Ltd and John Doe.
+John will provide web development services.
+Payment will be made in 30 days.
+No penalty for late payment.
+Company can terminate anytime.

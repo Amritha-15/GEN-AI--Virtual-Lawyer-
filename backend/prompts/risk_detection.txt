@@ -1,0 +1,9 @@
+Analyze the following legal text for risks. Provide a structured response in JSON format with the following keys:
+- "identified_risks": A list of potential legal risks (e.g., ["Breach of contract", "Unfair penalties"]).
+- "explanation": A simple English explanation of the risks (under 150 words).
+- "mitigation_suggestions": A list of ways to mitigate the risks (e.g., ["Consult a lawyer", "Negotiate terms"]).
+
+Legal text:
+{text}
+
+Respond only with valid JSON, no additional text.
